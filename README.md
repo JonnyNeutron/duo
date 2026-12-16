@@ -15,7 +15,7 @@ Duo is early. Expect rough edges.
 
 ## Flash it
 
-A prebuilt full image for stage 2 is attached to the latest release. Flash it at address 0x0.
+A prebuilt full image for stage 2 is in [firmware/duo-stage2c-full.bin](firmware/duo-stage2c-full.bin). Flash it at address 0x0.
 
 1. Power switch off, hold the trackball, power switch on (download mode).
 2. `pip install esptool`, then `esptool --chip esp32s3 write-flash 0x0 duo-stage2c-full.bin`, or use a browser flasher such as esptool-js.
